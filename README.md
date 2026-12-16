@@ -1,8 +1,3 @@
-git add .
-git commit -m "Add Lab 3.1.9 DNS Lookups write-up and root README"
-git branch -M main
-git push -u origin main# Ethical Hacking Labs Portfolio
-
 **Ian Otieno** · BSc Information Technology, University of Eldoret · Eldoret, Kenya
 
 I am building hands-on experience in **ethical hacking and cybersecurity**. This repository documents the labs I complete in the **Cisco Networking Academy Ethical Hacker** course. Each lab is written up as a short case study: the environment, what I did, what I observed, the security finding, and what I would recommend.
